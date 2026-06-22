@@ -34,4 +34,5 @@ About the Author
 Arianna Jolly is an engineering systems thinker and AI researcher specializing in how complex organizations design systems that shape human outcomes, and how data, analytics, and AI can improve organizational decision-making.
 
 linkedin.com/in/ariannajolly
+
 ariannajolly.com
