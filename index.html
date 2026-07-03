@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Organizational AI Readiness Assessment | Arianna Jolly</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet">
 <style>
 :root {
   --ink: #0F1521;
@@ -204,7 +204,7 @@ body {
 }
 
 .assess-logo {
-  font-family: 'DM Serif Display', serif;
+  font-family: 'Fraunces', 'DM Serif Display', serif;
   font-size: 16px;
   color: var(--white);
   white-space: nowrap;
@@ -283,7 +283,7 @@ body {
 }
 
 .q-text {
-  font-family: 'DM Serif Display', serif;
+  font-family: 'Fraunces', 'DM Serif Display', serif;
   font-size: clamp(18px, 2.5vw, 22px);
   font-weight: 400;
   color: var(--ink);
@@ -383,7 +383,8 @@ body {
 #results { display: none; min-height: 100vh; }
 
 .results-hero {
-  background: var(--ink);
+  background: linear-gradient(165deg, var(--white) 0%, var(--paper) 100%);
+  border-bottom: 3px solid var(--teal);
   padding: 56px 48px 48px;
   position: relative;
   overflow: hidden;
@@ -395,7 +396,7 @@ body {
   top: -80px; right: -80px;
   width: 300px; height: 300px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(2,168,151,0.15), transparent 65%);
+  background: radial-gradient(circle, rgba(2,122,111,0.10), transparent 65%);
 }
 
 .results-eyebrow {
@@ -403,25 +404,25 @@ body {
   font-size: 11px;
   letter-spacing: 3px;
   text-transform: uppercase;
-  color: var(--teal-light);
+  color: var(--teal);
   margin-bottom: 16px;
   position: relative;
   z-index: 1;
 }
 
 .results-org-name {
-  font-family: 'DM Serif Display', serif;
+  font-family: 'Fraunces', 'DM Serif Display', serif;
   font-size: clamp(28px, 4vw, 44px);
-  color: var(--white);
+  color: var(--ink);
   margin-bottom: 8px;
   position: relative;
   z-index: 1;
 }
 
 .results-level {
-  font-family: 'DM Serif Display', serif;
+  font-family: 'Fraunces', 'DM Serif Display', serif;
   font-size: clamp(18px, 2.5vw, 24px);
-  color: var(--gold-light);
+  color: var(--gold);
   font-style: italic;
   position: relative;
   z-index: 1;
@@ -437,7 +438,7 @@ body {
 }
 
 .score-big {
-  font-family: 'DM Serif Display', serif;
+  font-family: 'Fraunces', 'DM Serif Display', serif;
   font-size: 80px;
   font-weight: 400;
   line-height: 1;
@@ -445,7 +446,7 @@ body {
 
 .score-denom {
   font-size: 28px;
-  color: rgba(255,255,255,0.4);
+  color: var(--slate);
   font-family: 'DM Mono', monospace;
 }
 
@@ -468,7 +469,7 @@ body {
 }
 
 .radar-title {
-  font-family: 'DM Serif Display', serif;
+  font-family: 'Fraunces', 'DM Serif Display', serif;
   font-size: 20px;
   color: var(--ink);
   margin-bottom: 24px;
@@ -476,8 +477,10 @@ body {
 }
 
 canvas#radarChart {
-  max-width: 340px;
-  max-height: 340px;
+  max-width: 420px;
+  max-height: 380px;
+  width: 100%;
+  height: auto;
 }
 
 /* DIMENSION SCORES */
@@ -524,7 +527,7 @@ canvas#radarChart {
 }
 
 .recs-title {
-  font-family: 'DM Serif Display', serif;
+  font-family: 'Fraunces', 'DM Serif Display', serif;
   font-size: 20px;
   color: var(--ink);
   margin-bottom: 20px;
@@ -560,35 +563,37 @@ canvas#radarChart {
 
 /* FRAMEWORK NOTE */
 .framework-note {
-  background: var(--ink);
+  background: var(--white);
+  border: 1px solid var(--paper-mid);
+  border-left: 3px solid var(--teal);
   border-radius: 16px;
   padding: 32px 36px;
   margin-bottom: 28px;
 }
 
 .fn-title {
-  font-family: 'DM Serif Display', serif;
+  font-family: 'Fraunces', 'DM Serif Display', serif;
   font-size: 18px;
-  color: var(--white);
+  color: var(--ink);
   margin-bottom: 10px;
 }
 
 .fn-text {
   font-size: 13px;
-  color: rgba(255,255,255,0.55);
+  color: var(--ink-light);
   line-height: 1.7;
   margin-bottom: 16px;
 }
 
 .fn-chips { display: flex; gap: 8px; flex-wrap: wrap; }
 .fn-chip {
-  background: rgba(255,255,255,0.08);
-  border: 1px solid rgba(255,255,255,0.12);
+  background: var(--paper);
+  border: 1px solid var(--paper-mid);
   border-radius: 6px;
   padding: 5px 12px;
   font-family: 'DM Mono', monospace;
   font-size: 10px;
-  color: rgba(255,255,255,0.6);
+  color: var(--slate);
   letter-spacing: 1px;
 }
 
@@ -636,7 +641,7 @@ canvas#radarChart {
 }
 
 .context-title {
-  font-family: 'DM Serif Display', serif;
+  font-family: 'Fraunces', 'DM Serif Display', serif;
   font-size: clamp(26px, 4vw, 38px);
   font-weight: 400;
   color: var(--ink);
@@ -867,7 +872,7 @@ canvas#radarChart {
 
     <div class="radar-wrap">
       <div class="radar-title">Readiness by Dimension</div>
-      <canvas id="radarChart" width="340" height="340"></canvas>
+      <canvas id="radarChart" width="420" height="380"></canvas>
     </div>
 
     <div class="dim-scores" id="dimScores"></div>
@@ -918,7 +923,7 @@ const dimensions = [
   { id: 'culture', label: 'Decision Culture', icon: '🧠', color: '#C4860A', barColor: '#F5A623' },
   { id: 'leadership', label: 'Leadership Alignment', icon: '🎯', color: '#4338CA', barColor: '#6366F1' },
   { id: 'workforce', label: 'Workforce Preparedness', icon: '👥', color: '#7E22CE', barColor: '#A855F7' },
-  { id: 'governance', label: 'Governance & Ethics', icon: '⚖️', color: '#B83250', barColor: '#E4507A' }
+  { id: 'governance', label: 'Governance and Ethics', icon: '⚖️', color: '#B83250', barColor: '#E4507A' }
 ];
 
 const questions = [
@@ -1222,10 +1227,10 @@ function showResults() {
 
   // Level
   let level, scoreColor;
-  if (overall >= 80) { level = 'AI-Ready Organization'; scoreColor = '#03A897'; }
-  else if (overall >= 60) { level = 'Emerging AI Readiness'; scoreColor = '#F5A623'; }
-  else if (overall >= 40) { level = 'Developing Foundations'; scoreColor = '#A855F7'; }
-  else { level = 'Early Stage, Build First'; scoreColor = '#E4507A'; }
+  if (overall >= 80) { level = 'AI-Ready Organization'; scoreColor = '#027A6F'; }
+  else if (overall >= 60) { level = 'Emerging AI Readiness'; scoreColor = '#C4860A'; }
+  else if (overall >= 40) { level = 'Developing Foundations'; scoreColor = '#7E22CE'; }
+  else { level = 'Early Stage, Build First'; scoreColor = '#B83250'; }
 
   document.getElementById('resultsTitle').textContent = orgName;
   document.getElementById('resultsLevel').textContent = level;
@@ -1333,7 +1338,7 @@ function drawRadar(dimScores) {
   const ctx = canvas.getContext('2d');
   const W = canvas.width, H = canvas.height;
   const cx = W / 2, cy = H / 2;
-  const R = Math.min(W, H) * 0.38;
+  const R = Math.min(W, H) * 0.33;
   const n = dimScores.length;
 
   ctx.clearRect(0, 0, W, H);
@@ -1398,7 +1403,7 @@ function drawRadar(dimScores) {
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
   dimScores.forEach((d, i) => {
-    const labelR = R + 28;
+    const labelR = R + 22;
     const x = cx + Math.cos(angles[i]) * labelR;
     const y = cy + Math.sin(angles[i]) * labelR;
     ctx.fillStyle = d.color;
