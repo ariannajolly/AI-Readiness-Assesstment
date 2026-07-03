@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ariannajolly.github.io/AI-Readiness-Assesstment/"><img alt="Live Tool" src="https://img.shields.io/badge/Live_Tool-Launch_Assessment-027A6F?style=for-the-badge&logo=github"></a>
+  <a href="https://ariannajolly.github.io/AI-Readiness-Assessment/"><img alt="Live Tool" src="https://img.shields.io/badge/Live_Tool-Launch_Assessment-027A6F?style=for-the-badge&logo=github"></a>
   <img alt="Built with" src="https://img.shields.io/badge/Built_with-HTML_·_CSS_·_JS-1E2D45?style=for-the-badge">
   <img alt="No frameworks" src="https://img.shields.io/badge/No_frameworks-Zero_build_step-C4860A?style=for-the-badge">
 </p>
@@ -152,12 +152,12 @@ Open `index.html` in any browser. No installation, no build step, no dependencie
 
 ```bash
 # clone and open locally
-git clone https://github.com/ariannajolly/AI-Readiness-Assesstment.git
-cd AI-Readiness-Assesstment
+git clone https://github.com/ariannajolly/AI-Readiness-Assessment.git
+cd AI-Readiness-Assessment
 open index.html
 ```
 
-Or use the hosted version: **[Launch the assessment](https://ariannajolly.github.io/AI-Readiness-Assesstment/)**
+Or use the hosted version: **[Launch the assessment](https://ariannajolly.github.io/AI-Readiness-Assessment/)**
 
 ---
 
