@@ -1,61 +1,77 @@
-<h1 align="center">Organizational AI Readiness Assessment</h1>
+<a id="readme-top"></a>
 
-<p align="center">
-  <em>Most AI implementations fail not because of the technology,<br>
-  but because the organizational foundations were not ready to receive it.</em>
+<div align="center">
+
+<img src="assets/hero-intro.png" alt="Organizational AI Readiness Assessment, a tool by Arianna Jolly, with the headline Is Your Organization Ready for AI" width="840">
+
+<h1>Organizational AI Readiness Assessment</h1>
+
+<p><strong>Diagnose your organization's readiness for AI across five human-centered dimensions.</strong></p>
+
+<p>
+  <a href="https://ariannajolly.github.io/AI-Readiness-Assessment/"><strong>View Live Demo</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/ariannajolly/AI-Readiness-Assessment/issues">Report a Bug</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/ariannajolly/AI-Readiness-Assessment/issues">Request a Feature</a>
 </p>
 
-<p align="center">
-  <a href="https://ariannajolly.github.io/AI-Readiness-Assessment/"><img alt="Live Tool" src="https://img.shields.io/badge/Live_Tool-Launch_Assessment-027A6F?style=for-the-badge&logo=github"></a>
-  <img alt="Built with" src="https://img.shields.io/badge/Built_with-HTML_·_CSS_·_JS-1E2D45?style=for-the-badge">
-  <img alt="No frameworks" src="https://img.shields.io/badge/No_frameworks-Zero_build_step-C4860A?style=for-the-badge">
+<p>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-C4860A?style=for-the-badge"></a>
+  <a href="https://ariannajolly.github.io/AI-Readiness-Assessment/"><img alt="Live Demo" src="https://img.shields.io/badge/Live-Demo-027A6F?style=for-the-badge"></a>
+  <img alt="No build step" src="https://img.shields.io/badge/No_Build_Step-Single_File-1E2D45?style=for-the-badge">
 </p>
 
-<p align="center">
-  <img alt="NIST AI RMF" src="https://img.shields.io/badge/NIST-AI_RMF-027A6F">
-  <img alt="EU AI Act" src="https://img.shields.io/badge/EU-AI_Act-027A6F">
-  <img alt="Human-Centered Design" src="https://img.shields.io/badge/Human--Centered-Design-C4860A">
-  <img alt="Data Pipeline" src="https://img.shields.io/badge/Data-Pipeline_(Supabase)-1E2D45">
+<p>
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-1E2D45?style=flat-square&logo=html5&logoColor=white">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1E2D45?style=flat-square&logo=css3&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1E2D45?style=flat-square&logo=javascript&logoColor=white">
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-027A6F?style=flat-square&logo=supabase&logoColor=white">
+  <img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-027A6F?style=flat-square">
 </p>
+
+</div>
 
 ---
 
-## What this tool does
-
-This is an interactive tool that diagnoses an organization's real readiness for AI adoption across **five human-centered dimensions**, before a single dollar is spent on AI tooling. It is built on the belief that AI strategy is fundamentally an organizational design problem, not a technology problem.
-
-You answer **15 questions** (three per dimension). The tool returns an overall readiness score out of 100, a radar chart across the five dimensions, dimension-level scores, and prioritized recommendations grounded in established governance frameworks.
-
-> **Why it matters:** Organizations that define the human and organizational foundations first, then adopt AI, consistently outperform those that buy the technology and hope adoption follows.
+<details>
+  <summary><strong>Table of Contents</strong></summary>
+  <ol>
+    <li><a href="#about-the-project">About the Project</a></li>
+    <li><a href="#the-five-dimensions">The Five Dimensions</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#built-with">Built With</a></li>
+    <li><a href="#how-it-works">How It Works</a></li>
+    <li><a href="#screenshots">Screenshots</a></li>
+    <li><a href="#getting-started">Getting Started</a></li>
+    <li><a href="#the-data-pipeline">The Data Pipeline</a></li>
+    <li><a href="#roadmap">Roadmap</a></li>
+    <li><a href="#contributing">Contributing</a></li>
+    <li><a href="#license">License</a></li>
+    <li><a href="#author">Author</a></li>
+    <li><a href="#acknowledgments">Acknowledgments</a></li>
+  </ol>
+</details>
 
 ---
 
-## The five readiness dimensions
+## About the Project
 
-```mermaid
-mindmap
-  root((AI<br>Readiness))
-    Data Infrastructure
-      Right data, well structured
-      Trustworthy when decisions are made
-      Captures human context
-    Decision Culture
-      Evidence over hierarchy
-      Psychological safety
-      Honest analysis reaches leaders
-    Leadership Alignment
-      Specific problems defined
-      Change, not just technology
-      Accountability for outcomes
-    Workforce Preparedness
-      AI literacy across levels
-      Transition support
-      Augmentation, not replacement fear
-    Governance and Ethics
-      Formal AI policies
-      Bias and fairness review
-      Human in the loop
-```
+Most AI implementations fail not because of the technology, but because the organizational foundations were not ready to receive it.
+
+The Organizational AI Readiness Assessment is a lightweight, single-page tool that helps organizations understand how prepared they are to adopt AI responsibly. Through 15 questions across five human-centered dimensions, it produces an overall readiness score, a visual profile, and prioritized recommendations grounded in established frameworks like the NIST AI Risk Management Framework and the EU AI Act. It runs entirely in the browser, needs no accounts, and is built to be privacy-conscious.
+
+<div align="center">
+  <a href="https://ariannajolly.github.io/AI-Readiness-Assessment/">
+    <img src="assets/screenshot-results.png" alt="Results report showing an overall readiness score of 92 out of 100, a radar chart across the five dimensions, dimension bars, and prioritized recommendations" width="720">
+  </a>
+</div>
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+## The Five Dimensions
+
+AI strategy is fundamentally an organizational design problem, not a technology problem. The assessment measures readiness across five human-centered dimensions:
 
 | # | Dimension | The question it answers |
 |---|-----------|-------------------------|
@@ -65,13 +81,42 @@ mindmap
 | 4 | **Workforce Preparedness** | Does the workforce have the AI literacy and transition support to adopt tools, not resist them? |
 | 5 | **Governance and Ethics** | Are there formal policies for AI selection, testing, bias review, and human oversight? |
 
----
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-## How the assessment experience flows
+## Features
+
+| Feature | Description |
+|---------|-------------|
+| **Five-dimension diagnosis** | Scores readiness across Data Infrastructure, Decision Culture, Leadership Alignment, Workforce Preparedness, and Governance and Ethics |
+| **15 focused questions** | Three per dimension, each scored on a 1 to 4 scale |
+| **Overall readiness score** | A single score out of 100 with a named readiness level |
+| **Interactive radar chart** | Rendered with the native HTML Canvas API, no charting library |
+| **Dimension bars** | Each area shown as a color-coded percentage |
+| **Prioritized recommendations** | Guidance generated from your weakest-scoring dimensions, labeled High, Medium, or Low |
+| **Framework grounded** | References the NIST AI RMF and the EU AI Act throughout |
+| **Optional data pipeline** | Anonymized results can be saved to a Supabase backend for analysis, off by default |
+| **Zero dependencies** | No frameworks, no build step, and it fails silently if a database is not configured |
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+## Built With
+
+- **HTML5**
+- **CSS3**
+- **Vanilla JavaScript**, no frameworks and no build step
+- **HTML Canvas API** for the radar chart
+- **Supabase and PostgreSQL**, optional backend accessed via the REST API with Row Level Security
+- **GitHub Pages** for static hosting
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+## How It Works
+
+Each answer is scored 1 to 4. Each dimension has three questions, so a dimension scores out of 12, then converts to a percentage. The overall readiness score is the average of the five dimension percentages.
 
 ```mermaid
 flowchart LR
-  A[Intro<br>Why readiness matters] --> B[15 Questions<br>3 per dimension]
+  A[Intro] --> B[15 Questions<br>3 per dimension]
   B --> C[Optional context<br>industry · size · role]
   C --> D[Scoring engine]
   D --> E[Readiness score<br>out of 100]
@@ -84,23 +129,7 @@ flowchart LR
   style G fill:#E0F5F3,color:#0F1521
 ```
 
----
-
-## How scoring works
-
-Each answer is scored **1 to 4**. Each dimension has three questions, so a dimension scores out of 12, then converts to a percentage. The overall readiness score is the average of the five dimension percentages.
-
-```mermaid
-flowchart TD
-  Q[Each answer<br>scored 1 to 4] --> S[Sum the 3 answers<br>per dimension out of 12]
-  S --> P[Convert to a<br>dimension percentage]
-  P --> O[Average the five<br>dimensions out of 100]
-  O --> L{Readiness level}
-  L -->|80 to 100| L1[AI-Ready Organization]
-  L -->|60 to 79| L2[Emerging AI Readiness]
-  L -->|40 to 59| L3[Developing Foundations]
-  L -->|0 to 39| L4[Early Stage, Build First]
-```
+The resulting score maps to a readiness level:
 
 | Score range | Readiness level |
 |-------------|-----------------|
@@ -109,13 +138,45 @@ flowchart TD
 | 40 to 59 | **Developing Foundations** |
 | 0 to 39 | **Early Stage, Build First** |
 
-Recommendations are generated from your **weakest dimensions first** and labeled High, Medium, or Low priority, so the guidance is specific to where each organization actually stands.
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
----
+## Screenshots
 
-## From assessment to research dataset
+<div align="center">
 
-Every completed assessment can be saved as an anonymized record, turning a single-page tool into a small end-to-end **analytics engineering pipeline**: collection in the browser, storage in PostgreSQL, analysis in SQL, and visualization in Power BI or Tableau.
+<img src="assets/screenshot-question.png" alt="A question screen in the Data Infrastructure dimension with four scored answer options and a progress bar" width="720">
+
+<br><br>
+
+<img src="assets/radar.png" alt="Radar chart showing readiness across the five dimensions" width="460">
+
+</div>
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+## Getting Started
+
+No installation, no build step, and no dependencies.
+
+**Use the hosted version**
+
+Open the [live demo](https://ariannajolly.github.io/AI-Readiness-Assessment/) and begin the assessment.
+
+**Run it locally**
+
+```bash
+git clone https://github.com/ariannajolly/AI-Readiness-Assessment.git
+cd AI-Readiness-Assessment
+open index.html
+```
+
+The tool runs entirely in your browser. Saving to a database is optional and stays off until you configure it.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+## The Data Pipeline
+
+Every completed assessment can be saved as an anonymized record, turning a single-page tool into a small end-to-end analytics engineering pipeline: collection in the browser, storage in PostgreSQL, analysis in SQL, and visualization in Power BI or Tableau.
 
 ```mermaid
 flowchart LR
@@ -128,41 +189,64 @@ flowchart LR
   style V fill:#FEF6E4,color:#1E2D45
 ```
 
-Data collection is **anonymous and voluntary**. No names, no identifying details, only optional industry, organization size, and role context plus the scores. Row Level Security allows anonymous inserts but restricts reads to the authenticated owner, so the raw data stays private. The full schema, policies, analysis queries, and Power BI connection steps live in **[DATABASE_SETUP.md](DATABASE_SETUP.md)**.
+Data collection is anonymous and voluntary. No names, no identifying details, only optional industry, organization size, and role context plus the scores. Row Level Security allows anonymous inserts but restricts reads to the authenticated owner, so the raw data stays private. The full schema, policies, analysis queries, and Power BI connection steps live in **[DATABASE_SETUP.md](DATABASE_SETUP.md)**.
 
-> The tool never blocks on the database. If keys are not configured, it fails silently and the experience is unchanged for the user.
+The tool never blocks on the database. If keys are not configured, it fails silently and the experience is unchanged.
 
----
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-## Framework alignment
+## Roadmap
 
-| Framework | How it shows up |
-|-----------|-----------------|
-| **NIST AI Risk Management Framework** | Govern, Map, Measure, Manage structure the governance dimension and recommendations |
-| **EU AI Act** | Risk categories inform the governance and bias questions |
-| **Human-Centered AI** | Every dimension centers the people inside the system, not just the technology |
-| **Kotter 8-Step Change Model** | Frames AI adoption as an organizational change process |
-| **Organizational Behavior research** | Grounds the decision culture and workforce dimensions |
+- [x] Five-dimension scoring engine with radar visualization
+- [x] Prioritized recommendations from weakest dimensions
+- [x] Optional anonymized Supabase data pipeline with Row Level Security
+- [ ] Public Power BI and Tableau dashboards built from collected data
+- [ ] Accessibility pass for full keyboard and screen-reader support
 
----
+See the [open issues](https://github.com/ariannajolly/AI-Readiness-Assessment/issues) for a full list of proposed features and known items.
 
-## Run it
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-Open `index.html` in any browser. No installation, no build step, no dependencies. The tool runs entirely in the browser, and saving to the database is optional and off until keys are configured.
+## Contributing
 
-```bash
-# clone and open locally
-git clone https://github.com/ariannajolly/AI-Readiness-Assessment.git
-cd AI-Readiness-Assessment
-open index.html
-```
+Contributions, issues, and feature requests are welcome. If you have a suggestion that would improve the tool:
 
-Or use the hosted version: **[Launch the assessment](https://ariannajolly.github.io/AI-Readiness-Assessment/)**
+1. Fork the project
+2. Create your feature branch (`git checkout -b feature/your-idea`)
+3. Commit your changes (`git commit -m 'Add your idea'`)
+4. Push to the branch (`git push origin feature/your-idea`)
+5. Open a pull request
 
----
+You can also simply open an [issue](https://github.com/ariannajolly/AI-Readiness-Assessment/issues) with the tag "enhancement."
 
-## About the author
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-**Arianna Jolly** is a PhD candidate in Engineering and Computing Education at Florida International University, working in AI enablement and organizational change. She turns research insight into practical, human-centered systems that help organizations adopt AI responsibly.
+## License
 
-[LinkedIn](https://linkedin.com/in/ariannajolly) · [GitHub](https://github.com/ariannajolly)
+Distributed under the MIT License. See [`LICENSE`](LICENSE) for details.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+## Author
+
+<div align="center">
+
+**Arianna Jolly**
+
+PhD Candidate, Engineering and Computing Education, Florida International University
+AI Researcher and Systems Strategist · Organizational Design · Human-Centered AI
+
+<a href="https://linkedin.com/in/ariannajolly">LinkedIn</a> · <a href="https://github.com/ariannajolly">GitHub</a>
+
+</div>
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+## Acknowledgments
+
+- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+- [EU AI Act](https://artificial-intelligence-act.eu/)
+- [Shields.io](https://shields.io/) for the badges
+- [Google Fonts](https://fonts.google.com/): DM Serif Display, DM Sans, DM Mono, and Fraunces
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
