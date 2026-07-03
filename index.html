@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Organizational AI Readiness Assessment | Arianna Jolly</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet">
 <style>
 :root {
   --ink: #0F1521;
@@ -44,7 +44,7 @@ body {
 }
 
 .intro-top {
-  background: var(--ink);
+  background: linear-gradient(165deg, var(--white) 0%, var(--paper) 100%);
   padding: 56px 48px 48px;
   flex: 1;
   display: flex;
@@ -60,7 +60,7 @@ body {
   top: -120px; right: -120px;
   width: 400px; height: 400px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(2,168,151,0.12), transparent 65%);
+  background: radial-gradient(circle, rgba(2,122,111,0.10), transparent 65%);
   pointer-events: none;
 }
 
@@ -70,7 +70,7 @@ body {
   bottom: -60px; left: 10%;
   width: 240px; height: 240px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(196,134,10,0.08), transparent 65%);
+  background: radial-gradient(circle, rgba(196,134,10,0.10), transparent 65%);
   pointer-events: none;
 }
 
@@ -79,37 +79,53 @@ body {
   font-size: 11px;
   letter-spacing: 3px;
   text-transform: uppercase;
-  color: var(--teal-light);
+  color: var(--teal);
   margin-bottom: 20px;
   position: relative;
   z-index: 1;
 }
 
 .intro-top h1 {
-  font-family: 'DM Serif Display', serif;
+  font-family: 'Fraunces', 'DM Serif Display', serif;
+  font-optical-sizing: auto;
   font-size: clamp(38px, 6vw, 68px);
-  font-weight: 400;
-  color: var(--white);
-  line-height: 1.08;
+  font-weight: 500;
+  color: var(--ink);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
   margin-bottom: 8px;
   position: relative;
   z-index: 1;
 }
 
 .intro-top h1 em {
+  font-family: 'Fraunces', 'DM Serif Display', serif;
   font-style: italic;
-  color: var(--gold-light);
+  font-weight: 500;
+  color: var(--gold);
+}
+
+/* Signature teal stroke treatment on a key headline word */
+.stroke-word {
+  font-style: normal;
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--teal);
+  text-stroke: 1.5px var(--teal);
+  paint-order: stroke fill;
+}
+@supports not ((-webkit-text-stroke: 1px black) or (text-stroke: 1px black)) {
+  .stroke-word { color: var(--teal); }
 }
 
 .intro-subtitle {
   font-size: 16px;
-  color: rgba(255,255,255,0.55);
+  color: var(--ink-light);
   max-width: 520px;
   line-height: 1.7;
   margin-top: 16px;
   position: relative;
   z-index: 1;
-  font-weight: 300;
+  font-weight: 400;
 }
 
 .intro-bottom {
@@ -188,7 +204,7 @@ body {
 }
 
 .assess-logo {
-  font-family: 'DM Serif Display', serif;
+  font-family: 'Fraunces', 'DM Serif Display', serif;
   font-size: 16px;
   color: var(--white);
   white-space: nowrap;
@@ -267,7 +283,7 @@ body {
 }
 
 .q-text {
-  font-family: 'DM Serif Display', serif;
+  font-family: 'Fraunces', 'DM Serif Display', serif;
   font-size: clamp(18px, 2.5vw, 22px);
   font-weight: 400;
   color: var(--ink);
@@ -367,7 +383,8 @@ body {
 #results { display: none; min-height: 100vh; }
 
 .results-hero {
-  background: var(--ink);
+  background: linear-gradient(165deg, var(--white) 0%, var(--paper) 100%);
+  border-bottom: 3px solid var(--teal);
   padding: 56px 48px 48px;
   position: relative;
   overflow: hidden;
@@ -379,7 +396,7 @@ body {
   top: -80px; right: -80px;
   width: 300px; height: 300px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(2,168,151,0.15), transparent 65%);
+  background: radial-gradient(circle, rgba(2,122,111,0.10), transparent 65%);
 }
 
 .results-eyebrow {
@@ -387,25 +404,25 @@ body {
   font-size: 11px;
   letter-spacing: 3px;
   text-transform: uppercase;
-  color: var(--teal-light);
+  color: var(--teal);
   margin-bottom: 16px;
   position: relative;
   z-index: 1;
 }
 
 .results-org-name {
-  font-family: 'DM Serif Display', serif;
+  font-family: 'Fraunces', 'DM Serif Display', serif;
   font-size: clamp(28px, 4vw, 44px);
-  color: var(--white);
+  color: var(--ink);
   margin-bottom: 8px;
   position: relative;
   z-index: 1;
 }
 
 .results-level {
-  font-family: 'DM Serif Display', serif;
+  font-family: 'Fraunces', 'DM Serif Display', serif;
   font-size: clamp(18px, 2.5vw, 24px);
-  color: var(--gold-light);
+  color: var(--gold);
   font-style: italic;
   position: relative;
   z-index: 1;
@@ -421,7 +438,7 @@ body {
 }
 
 .score-big {
-  font-family: 'DM Serif Display', serif;
+  font-family: 'Fraunces', 'DM Serif Display', serif;
   font-size: 80px;
   font-weight: 400;
   line-height: 1;
@@ -429,7 +446,7 @@ body {
 
 .score-denom {
   font-size: 28px;
-  color: rgba(255,255,255,0.4);
+  color: var(--slate);
   font-family: 'DM Mono', monospace;
 }
 
@@ -452,7 +469,7 @@ body {
 }
 
 .radar-title {
-  font-family: 'DM Serif Display', serif;
+  font-family: 'Fraunces', 'DM Serif Display', serif;
   font-size: 20px;
   color: var(--ink);
   margin-bottom: 24px;
@@ -460,8 +477,10 @@ body {
 }
 
 canvas#radarChart {
-  max-width: 340px;
-  max-height: 340px;
+  max-width: 420px;
+  max-height: 380px;
+  width: 100%;
+  height: auto;
 }
 
 /* DIMENSION SCORES */
@@ -508,7 +527,7 @@ canvas#radarChart {
 }
 
 .recs-title {
-  font-family: 'DM Serif Display', serif;
+  font-family: 'Fraunces', 'DM Serif Display', serif;
   font-size: 20px;
   color: var(--ink);
   margin-bottom: 20px;
@@ -544,35 +563,37 @@ canvas#radarChart {
 
 /* FRAMEWORK NOTE */
 .framework-note {
-  background: var(--ink);
+  background: var(--white);
+  border: 1px solid var(--paper-mid);
+  border-left: 3px solid var(--teal);
   border-radius: 16px;
   padding: 32px 36px;
   margin-bottom: 28px;
 }
 
 .fn-title {
-  font-family: 'DM Serif Display', serif;
+  font-family: 'Fraunces', 'DM Serif Display', serif;
   font-size: 18px;
-  color: var(--white);
+  color: var(--ink);
   margin-bottom: 10px;
 }
 
 .fn-text {
   font-size: 13px;
-  color: rgba(255,255,255,0.55);
+  color: var(--ink-light);
   line-height: 1.7;
   margin-bottom: 16px;
 }
 
 .fn-chips { display: flex; gap: 8px; flex-wrap: wrap; }
 .fn-chip {
-  background: rgba(255,255,255,0.08);
-  border: 1px solid rgba(255,255,255,0.12);
+  background: var(--paper);
+  border: 1px solid var(--paper-mid);
   border-radius: 6px;
   padding: 5px 12px;
   font-family: 'DM Mono', monospace;
   font-size: 10px;
-  color: rgba(255,255,255,0.6);
+  color: var(--slate);
   letter-spacing: 1px;
 }
 
@@ -605,6 +626,98 @@ canvas#radarChart {
 
 .btn-retake:hover { background: var(--teal); color: var(--white); }
 
+/* ── CONTEXT SCREEN (optional, anonymous) ── */
+#context { display: none; min-height: 100vh; background: var(--paper); }
+
+.context-body { max-width: 640px; margin: 0 auto; padding: 56px 24px 80px; }
+
+.context-eyebrow {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 16px;
+}
+
+.context-title {
+  font-family: 'Fraunces', 'DM Serif Display', serif;
+  font-size: clamp(26px, 4vw, 38px);
+  font-weight: 400;
+  color: var(--ink);
+  line-height: 1.14;
+  margin-bottom: 14px;
+}
+
+.context-sub { font-size: 15px; color: var(--ink-light); line-height: 1.7; margin-bottom: 10px; }
+
+.context-note {
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  color: var(--slate);
+  letter-spacing: 0.4px;
+  margin-bottom: 32px;
+}
+
+.context-card {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: var(--shadow);
+  margin-bottom: 24px;
+  border-top: 3px solid var(--teal);
+}
+
+.field { margin-bottom: 22px; }
+.field:last-child { margin-bottom: 0; }
+
+.field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 8px;
+}
+
+.field select {
+  width: 100%;
+  padding: 13px 16px;
+  font-size: 14px;
+  font-family: 'DM Sans', sans-serif;
+  color: var(--ink);
+  background-color: var(--paper);
+  border: 2px solid var(--paper-mid);
+  border-radius: 10px;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2364748B' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><polyline points='6 9 12 15 18 9'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+}
+
+.field select:focus { outline: none; border-color: var(--teal); background-color: var(--teal-pale); }
+
+.context-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.btn-skip {
+  background: transparent;
+  border: none;
+  color: var(--slate);
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  padding: 13px 4px;
+  transition: color 0.18s;
+}
+.btn-skip:hover { color: var(--ink); text-decoration: underline; }
+
 @media (max-width: 600px) {
   .intro-top, .intro-bottom, .assess-header, .results-hero { padding-left: 24px; padding-right: 24px; }
   .assess-body, .results-body { padding-left: 16px; padding-right: 16px; }
@@ -620,8 +733,8 @@ canvas#radarChart {
 <div id="intro">
   <div class="intro-top">
     <div class="intro-eyebrow">Assessment Tool · Arianna Jolly</div>
-    <h1>Is Your Organization<br>Ready for <em>AI?</em></h1>
-    <p class="intro-subtitle">Most AI implementations fail not because of the technology and but because the organizational foundations were not ready to receive it. This assessment diagnoses your organization's real readiness across five human-centered dimensions.</p>
+    <h1>Is Your Organization<br><span class="stroke-word">Ready</span> for <em>AI?</em></h1>
+    <p class="intro-subtitle">Most AI implementations fail not because of the technology, but because the organizational foundations were not ready to receive it. This assessment diagnoses your organization's real readiness across five human-centered dimensions, before you invest a dollar in tools.</p>
   </div>
   <div class="intro-bottom">
     <div class="intro-meta">
@@ -675,6 +788,75 @@ canvas#radarChart {
   </div>
 </div>
 
+<!-- ══════════════════ CONTEXT (optional, anonymous) ══════════════════ -->
+<div id="context">
+  <div class="assess-header">
+    <div class="assess-logo">AI Readiness · Arianna Jolly</div>
+    <div class="progress-wrap">
+      <div class="progress-label">
+        <span>Progress</span>
+        <span>Complete</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" style="width:100%"></div>
+      </div>
+    </div>
+  </div>
+  <div class="context-body">
+    <div class="context-eyebrow">Optional · Anonymous</div>
+    <h2 class="context-title">One last step, entirely optional</h2>
+    <p class="context-sub">Sharing a little context helps build anonymized research on how different kinds of organizations approach AI readiness. Every field is voluntary, and nothing here identifies you or your organization.</p>
+    <p class="context-note">You can skip this and still see your full results.</p>
+    <div class="context-card">
+      <div class="field">
+        <label for="ctxIndustry">Industry</label>
+        <select id="ctxIndustry">
+          <option value="">Prefer not to say</option>
+          <option>Technology and Software</option>
+          <option>Healthcare and Life Sciences</option>
+          <option>Financial Services</option>
+          <option>Education</option>
+          <option>Government and Public Sector</option>
+          <option>Manufacturing</option>
+          <option>Retail and Consumer</option>
+          <option>Nonprofit</option>
+          <option>Professional Services</option>
+          <option>Energy and Utilities</option>
+          <option>Media and Entertainment</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="ctxSize">Organization size</label>
+        <select id="ctxSize">
+          <option value="">Prefer not to say</option>
+          <option>1 to 50 employees</option>
+          <option>51 to 200 employees</option>
+          <option>201 to 1,000 employees</option>
+          <option>1,001 to 5,000 employees</option>
+          <option>More than 5,000 employees</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="ctxRole">Your role</label>
+        <select id="ctxRole">
+          <option value="">Prefer not to say</option>
+          <option>Executive leadership</option>
+          <option>Director or VP</option>
+          <option>Manager</option>
+          <option>Individual contributor</option>
+          <option>Consultant or advisor</option>
+          <option>Other</option>
+        </select>
+      </div>
+    </div>
+    <div class="context-actions">
+      <button class="btn-skip" onclick="skipContext()">Skip and see results</button>
+      <button class="btn-next" onclick="submitContext()">See My Results →</button>
+    </div>
+  </div>
+</div>
+
 <!-- ══════════════════ RESULTS ══════════════════ -->
 <div id="results">
   <div class="results-hero">
@@ -690,7 +872,7 @@ canvas#radarChart {
 
     <div class="radar-wrap">
       <div class="radar-title">Readiness by Dimension</div>
-      <canvas id="radarChart" width="340" height="340"></canvas>
+      <canvas id="radarChart" width="420" height="380"></canvas>
     </div>
 
     <div class="dim-scores" id="dimScores"></div>
@@ -704,8 +886,8 @@ canvas#radarChart {
       <div class="fn-title">Framework Alignment</div>
       <div class="fn-text">This assessment references established AI governance frameworks and organizational behavior research. Recommendations are grounded in evidence-based practice for responsible AI adoption.</div>
       <div class="fn-chips">
-        <span class="fn-chip">NIST AI RMF and GOVERN</span>
-        <span class="fn-chip">NIST AI RMF and MAP</span>
+        <span class="fn-chip">NIST AI RMF: Govern</span>
+        <span class="fn-chip">NIST AI RMF: Map</span>
         <span class="fn-chip">EU AI Act Risk Categories</span>
         <span class="fn-chip">Kotter Change Model</span>
         <span class="fn-chip">Human-Centered AI Principles</span>
@@ -715,22 +897,33 @@ canvas#radarChart {
     <button class="btn-retake" onclick="retake()">Retake Assessment</button>
 
     <div class="attribution">
-      Developed by <a href="https://ariannajolly.com" target="_blank">Arianna Jolly</a> · PhD Candidate, Engineering & Computing Education · Florida International University<br>
-      AI Researcher & Systems Strategist · Organizational Design · Human-Centered AI<br>
-      <a href="https://linkedin.com/in/ariannajolly" target="_blank">linkedin.com/in/ariannajolly</a> · <a href="https://github.com/ariannajolly" target="_blank">github.com/ariannajolly</a>
+      Developed by <strong>Arianna Jolly</strong> · PhD Candidate, Engineering and Computing Education · Florida International University<br>
+      AI Researcher and Systems Strategist · Organizational Design · Human-Centered AI<br>
+      <a href="https://linkedin.com/in/ariannajolly" target="_blank" rel="noopener">linkedin.com/in/ariannajolly</a> · <a href="https://github.com/ariannajolly" target="_blank" rel="noopener">github.com/ariannajolly</a>
     </div>
   </div>
 </div>
 
 <script>
-// ── DATA ──────────────────────────────────────────────────────────────────────
+// ╔════════════════════════════════════════════════════════════════╗
+// ║  SUPABASE CONFIG  ·  Paste your two keys between the quotes, then re-upload  ║
+// ║  this file. Both keys are safe to expose publicly: the anon key can only do  ║
+// ║  what your Row Level Security policy allows (anonymous inserts only).        ║
+// ║  Leave them blank to disable saving. The tool always works either way.       ║
+// ╚════════════════════════════════════════════════════════════════╝
+const SUPABASE_URL      = ''; // PASTE HERE  ·  e.g. https://abcdefghijkl.supabase.co
+const SUPABASE_ANON_KEY = ''; // PASTE HERE  ·  your project's anon public key
+const SUPABASE_TABLE    = 'assessment_responses';
+// ────────────────────────────────────────────────────────────────
+
+// ── DATA ───────────────────────────────────────────────────────
 
 const dimensions = [
   { id: 'data', label: 'Data Infrastructure', icon: '🗄️', color: '#027A6F', barColor: '#03A897' },
   { id: 'culture', label: 'Decision Culture', icon: '🧠', color: '#C4860A', barColor: '#F5A623' },
   { id: 'leadership', label: 'Leadership Alignment', icon: '🎯', color: '#4338CA', barColor: '#6366F1' },
   { id: 'workforce', label: 'Workforce Preparedness', icon: '👥', color: '#7E22CE', barColor: '#A855F7' },
-  { id: 'governance', label: 'Governance & Ethics', icon: '⚖️', color: '#B83250', barColor: '#E4507A' }
+  { id: 'governance', label: 'Governance and Ethics', icon: '⚖️', color: '#B83250', barColor: '#E4507A' }
 ];
 
 const questions = [
@@ -786,7 +979,7 @@ const questions = [
     context: 'An AI output is only valuable if the organization is structured to actually act on evidence rather than hierarchy.',
     options: [
       { text: 'Whoever speaks loudest or holds the most seniority usually drives the outcome', score: 1 },
-      { text: 'A mix and some decisions are evidence-based, others are driven by authority or relationships', score: 2 },
+      { text: 'A mix: some decisions are evidence-based, others are driven by authority or relationships', score: 2 },
       { text: 'Evidence generally guides decisions but is not systematically required', score: 3 },
       { text: 'Evidence-based reasoning is the standard expectation at every level of decision-making', score: 4 }
     ]
@@ -864,7 +1057,7 @@ const questions = [
     text: 'How do your employees currently feel about AI\'s impact on their roles?',
     context: 'Workforce anxiety about AI, when unaddressed, creates active resistance that undermines adoption regardless of tool quality.',
     options: [
-      { text: 'There is significant anxiety and employees worry AI will replace their roles and no one is addressing it', score: 1 },
+      { text: 'There is significant anxiety, employees worry AI will replace their roles, and no one is addressing it', score: 1 },
       { text: 'Concern exists and leadership has acknowledged it, but systematic reassurance is lacking', score: 2 },
       { text: 'Most employees feel reasonably informed and supported, with some lingering uncertainty', score: 3 },
       { text: 'Employees broadly see AI as a tool that augments their capabilities, supported by clear communication and demonstrated organizational commitment', score: 4 }
@@ -876,7 +1069,7 @@ const questions = [
     text: 'Does your organization have explicit policies governing how AI tools are selected, tested, and deployed?',
     context: 'The NIST AI Risk Management Framework identifies governance as the foundational function for responsible AI. Organizations without it make avoidable errors at scale.',
     options: [
-      { text: 'No and AI tools are being adopted without formal policies, reviews, or standards', score: 1 },
+      { text: 'No. AI tools are being adopted without formal policies, reviews, or standards', score: 1 },
       { text: 'Some informal guidelines exist but they are not consistently applied or enforced', score: 2 },
       { text: 'Formal policies exist for some AI use cases but coverage is not comprehensive', score: 3 },
       { text: 'We have comprehensive AI governance policies covering selection, testing, deployment, and monitoring across all use cases', score: 4 }
@@ -896,7 +1089,7 @@ const questions = [
   {
     dim: 'governance', dimIdx: 4,
     text: 'Is there a meaningful human-in-the-loop process for AI decisions that significantly affect people?',
-    context: 'Human oversight of AI outputs is not a technical constraint and it is an organizational design choice that determines accountability.',
+    context: 'Human oversight of AI outputs is not a technical constraint, it is an organizational design choice that determines accountability.',
     options: [
       { text: 'AI outputs are often acted on without meaningful human review', score: 1 },
       { text: 'Human review happens sometimes, but it is inconsistent and lacks a defined process', score: 2 },
@@ -906,16 +1099,24 @@ const questions = [
   }
 ];
 
-// ── STATE ──────────────────────────────────────────────────────────────────────
+// ── STATE ──────────────────────────────────────────────────────
 
 let currentQ = 0;
 let answers = new Array(questions.length).fill(null);
 let orgName = '';
+let sessionId = null;
+let context = { industry: null, org_size: null, role: null };
 
-// ── NAVIGATION ────────────────────────────────────────────────────────────────
+function newSessionId() {
+  try { if (window.crypto && crypto.randomUUID) return crypto.randomUUID(); } catch (e) {}
+  return 'sess-' + Math.random().toString(36).slice(2) + Date.now().toString(36);
+}
+
+// ── NAVIGATION ─────────────────────────────────────────────
 
 function startAssessment() {
   orgName = prompt('What is your organization\'s name? (or type "My Organization" to continue)') || 'My Organization';
+  sessionId = newSessionId();
   document.getElementById('intro').style.display = 'none';
   document.getElementById('assessment').style.display = 'block';
   renderQuestion();
@@ -963,10 +1164,37 @@ function selectOption(i) {
 
 function goNext() {
   if (answers[currentQ] === null) return;
-  if (currentQ === questions.length - 1) { showResults(); return; }
+  if (currentQ === questions.length - 1) { showContext(); return; }
   currentQ++;
   renderQuestion();
   window.scrollTo(0, 0);
+}
+
+// ── CONTEXT STEP (optional, anonymous) ─────────────────────────────────
+
+function showContext() {
+  document.getElementById('assessment').style.display = 'none';
+  document.getElementById('context').style.display = 'block';
+  window.scrollTo(0, 0);
+}
+
+function valOrNull(id) {
+  const v = document.getElementById(id).value;
+  return v ? v : null;
+}
+
+function submitContext() {
+  context = {
+    industry: valOrNull('ctxIndustry'),
+    org_size: valOrNull('ctxSize'),
+    role: valOrNull('ctxRole')
+  };
+  showResults();
+}
+
+function skipContext() {
+  context = { industry: null, org_size: null, role: null };
+  showResults();
 }
 
 function goBack() {
@@ -976,10 +1204,11 @@ function goBack() {
   window.scrollTo(0, 0);
 }
 
-// ── RESULTS ───────────────────────────────────────────────────────────────────
+// ── RESULTS ────────────────────────────────────────────────
 
 function showResults() {
   document.getElementById('assessment').style.display = 'none';
+  document.getElementById('context').style.display = 'none';
   document.getElementById('results').style.display = 'block';
   window.scrollTo(0, 0);
 
@@ -998,10 +1227,10 @@ function showResults() {
 
   // Level
   let level, scoreColor;
-  if (overall >= 80) { level = 'AI-Ready Organization'; scoreColor = '#03A897'; }
-  else if (overall >= 60) { level = 'Emerging AI Readiness'; scoreColor = '#F5A623'; }
-  else if (overall >= 40) { level = 'Developing Foundations'; scoreColor = '#A855F7'; }
-  else { level = 'Early Stage and Build First'; scoreColor = '#E4507A'; }
+  if (overall >= 80) { level = 'AI-Ready Organization'; scoreColor = '#027A6F'; }
+  else if (overall >= 60) { level = 'Emerging AI Readiness'; scoreColor = '#C4860A'; }
+  else if (overall >= 40) { level = 'Developing Foundations'; scoreColor = '#7E22CE'; }
+  else { level = 'Early Stage, Build First'; scoreColor = '#B83250'; }
 
   document.getElementById('resultsTitle').textContent = orgName;
   document.getElementById('resultsLevel').textContent = level;
@@ -1035,6 +1264,43 @@ function showResults() {
 
   // Radar chart
   setTimeout(() => drawRadar(dimScores), 100);
+
+  // Save an anonymized record to Supabase (optional, never blocks the UI)
+  const byId = {};
+  dimScores.forEach(d => { byId[d.id] = d.pct; });
+  saveToSupabase({
+    session_id:       sessionId || newSessionId(),
+    total_score:      overall,
+    readiness_level:  level,
+    data_score:       byId.data,
+    culture_score:    byId.culture,
+    leadership_score: byId.leadership,
+    workforce_score:  byId.workforce,
+    governance_score: byId.governance,
+    industry:         context.industry,
+    org_size:         context.org_size,
+    respondent_role:  context.role
+  });
+}
+
+// ── SUPABASE SAVE (fire and forget, fails silently) ──────────────────────────────
+
+function saveToSupabase(payload) {
+  // No keys configured? Do nothing. The tool must always work without a database.
+  if (!SUPABASE_URL || !SUPABASE_ANON_KEY) return;
+  try {
+    const endpoint = SUPABASE_URL.replace(/\/+$/, '') + '/rest/v1/' + SUPABASE_TABLE;
+    fetch(endpoint, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'apikey': SUPABASE_ANON_KEY,
+        'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
+        'Prefer': 'return=minimal'
+      },
+      body: JSON.stringify(payload)
+    }).catch(function () { /* network or policy error: ignore, never block the user */ });
+  } catch (e) { /* ignore */ }
 }
 
 function generateRecs(dimScores, overall) {
@@ -1047,7 +1313,7 @@ function generateRecs(dimScores, overall) {
       if (d.id === 'culture') recs.push({ priority: 'high', title: 'Establish Decision Culture Norms', text: 'Create explicit organizational norms that make evidence-based reasoning the expectation, not the exception. Address psychological safety gaps so that honest analysis reaches decision-makers before problems compound.' });
       if (d.id === 'leadership') recs.push({ priority: 'high', title: 'Clarify AI Strategy at Leadership Level', text: 'Convene leadership to define the specific problems AI will address, the success metrics, and the sequencing before any further adoption. Ambiguous strategy at the top produces failed implementations at the bottom.' });
       if (d.id === 'workforce') recs.push({ priority: 'high', title: 'Launch Workforce AI Literacy Initiative', text: 'Implement structured AI literacy development before deploying tools. Address job displacement fears directly and honestly. Employees who understand AI as an augmentation tool, not a replacement threat, adopt faster and use tools more effectively.' });
-      if (d.id === 'governance') recs.push({ priority: 'high', title: 'Build AI Governance Framework', text: 'Establish formal AI policies covering tool selection, testing, deployment, and monitoring before expanding AI use. Reference the NIST AI Risk Management Framework\'s four functions and Govern, Map, Measure, and Manage and as a starting structure.' });
+      if (d.id === 'governance') recs.push({ priority: 'high', title: 'Build AI Governance Framework', text: 'Establish formal AI policies covering tool selection, testing, deployment, and monitoring before expanding AI use. Reference the NIST AI Risk Management Framework\'s four functions, Govern, Map, Measure, and Manage, as a starting structure.' });
     } else if (d.pct < 70) {
       if (d.id === 'data') recs.push({ priority: 'med', title: 'Deepen Data Quality and Coverage', text: 'Your data foundation exists but has gaps. Prioritize closing the gap between data that is easy to collect and data that actually explains the human outcomes your decisions affect.' });
       if (d.id === 'culture') recs.push({ priority: 'med', title: 'Strengthen Evidence-Based Decision Norms', text: 'Formalize processes that require evidence presentation in key decisions. Create feedback loops so decision-makers learn whether their data-driven choices actually produced the expected outcomes.' });
@@ -1072,7 +1338,7 @@ function drawRadar(dimScores) {
   const ctx = canvas.getContext('2d');
   const W = canvas.width, H = canvas.height;
   const cx = W / 2, cy = H / 2;
-  const R = Math.min(W, H) * 0.38;
+  const R = Math.min(W, H) * 0.33;
   const n = dimScores.length;
 
   ctx.clearRect(0, 0, W, H);
@@ -1137,7 +1403,7 @@ function drawRadar(dimScores) {
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
   dimScores.forEach((d, i) => {
-    const labelR = R + 28;
+    const labelR = R + 22;
     const x = cx + Math.cos(angles[i]) * labelR;
     const y = cy + Math.sin(angles[i]) * labelR;
     ctx.fillStyle = d.color;
@@ -1157,7 +1423,14 @@ function drawRadar(dimScores) {
 function retake() {
   currentQ = 0;
   answers = new Array(questions.length).fill(null);
+  context = { industry: null, org_size: null, role: null };
+  sessionId = null;
+  ['ctxIndustry', 'ctxSize', 'ctxRole'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.value = '';
+  });
   document.getElementById('results').style.display = 'none';
+  document.getElementById('context').style.display = 'none';
   document.getElementById('intro').style.display = 'flex';
 }
 </script>

@@ -1,0 +1,7 @@
+# Local working files (font downloads, render scratch)
+scratchpad-fonts/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.log
